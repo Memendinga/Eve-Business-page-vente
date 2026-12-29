@@ -15,7 +15,7 @@ h1{font-size:36px;line-height:1.08;margin:18px 0 8px}h2{font-size:22px;margin:32
 #accueil svg{display:block;width:100%;height:auto;max-height:210px}
 .b{display:block;border-radius:14px;padding:16px 18px;margin-top:14px;text-decoration:none;color:#22322a;background:#fbf6ea}
 .b strong{display:block;font-size:18px;line-height:1.3}.b span{font-size:14px}
-.b.o{background:#efc65a}.b.t{background:#a84628;color:#fff}
+.b.o{background:#efc65a}.b.q4{background:none;border:2px solid #fbf6ea;color:#fbf6ea}.b.t{background:#a84628;color:#fff}
 .links{margin-top:24px}.foot{margin-top:28px;font-size:14px;color:#cfdccf}
 </style>
 <svg viewBox="0 0 360 180" aria-hidden="true"><g transform="rotate(-6 120 90)"><rect x="42" y="14" width="150" height="190" rx="10" fill="#fbf6ea"/><g fill="none" stroke="#17402f" stroke-width="4"><rect x="60" y="36" width="22" height="22" rx="4"/><rect x="60" y="76" width="22" height="22" rx="4"/><rect x="60" y="116" width="22" height="22" rx="4"/></g><g stroke="#b9c2b2" stroke-width="7" stroke-linecap="round"><path d="M96 47h76M96 87h58M96 127h70"/></g><g fill="none" stroke="#a84628" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M64 46l7 8 16-21M64 86l7 8 16-21"/></g></g><path d="M0 180q90-26 180-10t180-8v18z" fill="#0f3022"/><g><path d="M276 124C275 92 278 62 280 38" fill="none" stroke="#5f9446" stroke-width="5" stroke-linecap="round"/><g fill="#7fb85c"><path d="M280 44C264 34 264 14 281 3c16 12 16 31-1 41z"/><path d="M278 72C256 74 242 60 240 40c21 0 36 12 38 32z"/><path d="M277 102C252 107 234 94 229 73c24-2 43 9 48 29z"/></g><g fill="#a3cf78"><path d="M278 62c1-20 14-33 35-34 0 21-13 35-35 34z"/><path d="M276 90c3-22 20-35 44-33-2 23-19 36-44 33z"/><path d="M276 116c5-19 22-29 45-24-5 20-22 30-45 24z"/></g><g fill="none" stroke="#17402f" stroke-width="1.6" stroke-linecap="round" opacity=".45"><path d="M280 40V16M275 68L250 48M273 98L240 80M282 58L303 38M281 86L309 65M282 112L310 97"/></g><path d="M246 130h60l-7 40q-1 5-6 5h-34q-5 0-6-5z" fill="#a84628"/><rect x="240" y="121" width="72" height="14" rx="4" fill="#c25a37"/></g></svg>
@@ -25,6 +25,7 @@ h1{font-size:36px;line-height:1.08;margin:18px 0 8px}h2{font-size:22px;margin:32
 <a class="b t" href="https://rec242.com/inscription" target="_blank" rel="noopener"><strong>S'inscrire à REC 242</strong><span>Le Réseau des Entrepreneurs du Congo. Gratuit, en 1 minute.</span></a>
 <a class="b o" href="#checklist"><strong>Faire la checklist gratuite</strong><span>Es-tu prêt(e) à te lancer ? 20 points, ton score tout de suite.</span></a>
 <a class="b" href="https://whatsapp.com/channel/0029Vb9uvpI6GcGFFwv6d13o" target="_blank" rel="noopener"><strong>Rejoindre ma chaîne WhatsApp</strong><span>Mes conseils, idées et guides, directement sur ton téléphone.</span></a>
+<a class="b q4" href="#demande"><strong>Parle-moi de ton projet</strong><span>Formation, diagnostic, accompagnement : dis-moi ce qu'il te faut.</span></a>
 </nav>
 <section>
 <style>
@@ -85,6 +86,45 @@ button{font:inherit;color:#fbf6ea;background:none;border:1px solid #7d9a89;borde
 <section class="res"><h2 id="rt"></h2><p id="rp"></p><a href="https://whatsapp.com/channel/0029Vb9uvpI6GcGFFwv6d13o" target="_blank" rel="noopener">Continuer sur la chaîne WhatsApp</a><br><button id="raz">Tout décocher</button></section>
 <div class="bar" id="bar" role="status"></div>
 </main>
+<main id="demande" hidden>
+<style>
+#demande fieldset{border:0;padding:0;margin:26px 0 0}
+#demande legend,#demande .l{display:block;font-weight:600;padding:0;margin-bottom:8px}
+#demande .l{margin-top:22px}
+.r{display:flex;gap:12px;align-items:center;min-height:48px;padding:10px 14px;margin-top:8px;background:#fbf6ea;color:#22322a;border-radius:10px;cursor:pointer}
+.r input{flex:none;width:22px;height:22px;margin:0;accent-color:#a84628}
+#demande select,#demande textarea,#demande .t{width:100%;min-height:48px;font:inherit;font-size:16px;color:#22322a;background:#fbf6ea;border:0;border-radius:10px;padding:11px 14px}
+#demande textarea{min-height:96px;resize:vertical}
+#demande .go{width:100%;background:#efc65a;color:#22322a;border:0;border-radius:14px;font-weight:700;font-size:18px;min-height:56px;margin-top:28px}
+#err{color:#ffd0bd;margin-top:14px}.n{font-size:14px;color:#cfdccf;margin-top:10px}
+#ok{background:#0f3022;border-radius:14px;padding:18px;margin-top:20px}#ok a{color:#efc65a;font-weight:600}
+</style>
+<a class="back" href="#accueil">Retour</a>
+<h1>Parle-moi de ton projet</h1>
+<p>Réponds à ces questions, puis envoie-moi ta demande sur WhatsApp.</p>
+<form id="f" novalidate>
+<fieldset><legend>1. De quoi as-tu besoin ?</legend>
+<label class="r"><input type="radio" name="b" id="b1" value="Une formation">Une formation précise</label>
+<label class="r"><input type="radio" name="b" id="b2" value="Un diagnostic de mon projet ou de mon entreprise">Un diagnostic de mon projet ou de mon entreprise</label>
+<label class="r"><input type="radio" name="b" id="b3" value="Un accompagnement">Un accompagnement</label>
+<label class="r"><input type="radio" name="b" id="b4" value="Me lancer dans une activité">Me lancer dans une activité</label>
+</fieldset>
+<label class="l" for="dom">2. Dans quel domaine ?</label>
+<select id="dom"><option value="">Choisir…</option><option>Agriculture</option><option>Élevage</option><option>Pisciculture</option><option>Commerce</option><option>Immobilier</option><option>Restauration ou transformation alimentaire</option><option>Beauté, mode ou couture</option><option>Services</option><option>Numérique</option><option>Autre</option><option>Je ne sais pas encore</option></select>
+<label class="l" for="det" id="ldet">3. Explique-moi en quelques mots</label>
+<textarea id="det" maxlength="600"></textarea>
+<label class="l" for="ou">4. Où en es-tu ?</label>
+<select id="ou"><option value="">Choisir…</option><option>J'ai seulement une idée</option><option>Je prépare mon lancement</option><option>J'ai déjà commencé</option><option>Mon entreprise est déclarée</option></select>
+<label class="l" for="nom">5. Ton nom et prénom</label>
+<input class="t" id="nom" autocomplete="name">
+<label class="l" for="vil">6. Ta ville et ton pays</label>
+<input class="t" id="vil">
+<p id="err" role="alert"></p>
+<button class="go" type="submit">Envoyer sur WhatsApp</button>
+<p class="n">WhatsApp s'ouvre avec ton message déjà écrit. Appuie sur Envoyer pour que je le reçoive.</p>
+</form>
+<div id="ok" hidden><p><strong>WhatsApp ne s'est pas ouvert ?</strong></p><p><a id="wa" href="#demande" target="_blank" rel="noopener">Ouvrir WhatsApp</a>, ou copie ton message et envoie-le au +242 06 725 79 50.</p><button type="button" id="cop">Copier mon message</button></div>
+</main>
 <script>{
 const $=i=>document.getElementById(i),c=[...document.querySelectorAll('.q input')],K='eve-checklist';
 try{const v=JSON.parse(localStorage.getItem(K)||'[]');c.forEach(e=>e.checked=v.includes(e.id))}catch{}
@@ -100,7 +140,19 @@ $('rt').textContent=t;$('rp').textContent=p;
 try{localStorage.setItem(K,JSON.stringify(on.map(e=>e.id)))}catch{}};
 c.forEach(e=>e.addEventListener('change',maj));
 $('raz').addEventListener('click',()=>{c.forEach(e=>e.checked=false);maj()});
-const vue=()=>{const l=location.hash==='#checklist';$('accueil').hidden=l;$('liste').hidden=!l;scrollTo(0,0)};
+const vue=()=>{const h=location.hash;$('liste').hidden=h!=='#checklist';$('demande').hidden=h!=='#demande';$('accueil').hidden=h==='#checklist'||h==='#demande';scrollTo(0,0)};
+const Q={b1:'3. Quelle formation veux-tu ?',b2:"3. Qu'est-ce qui te bloque aujourd'hui ?",b3:'3. Sur quoi veux-tu être accompagné(e) ?',b4:'3. Quelle activité veux-tu lancer ?'};
+const rad=[...document.querySelectorAll('input[name=b]')];
+rad.forEach(r=>r.addEventListener('change',()=>{$('ldet').textContent=Q[r.id]}));
+let msg='';$('f').addEventListener('input',()=>{$('err').textContent=''});
+$('f').addEventListener('submit',e=>{e.preventDefault();
+const b=rad.find(r=>r.checked),v=i=>$(i).value.trim();
+const m=!b?['b1','Choisis ce dont tu as besoin (question 1).']:!v('dom')?['dom','Choisis un domaine (question 2).']:!v('det')?['det','Réponds à la question 3.']:!v('ou')?['ou','Dis-moi où tu en es (question 4).']:!v('nom')?['nom','Écris ton nom (question 5).']:!v('vil')?['vil','Écris ta ville et ton pays (question 6).']:null;
+$('err').textContent=m?m[1]:'';if(m){$(m[0]).focus();return}
+msg='Bonjour Eve Business, je viens de votre page.\n\nBesoin : '+b.value+'\nDomaine : '+v('dom')+'\nMa demande : '+v('det')+'\nOù j\'en suis : '+v('ou')+'\nNom : '+v('nom')+'\nVille et pays : '+v('vil');
+const u='https://wa.me/242067257950?text='+encodeURIComponent(msg);
+$('wa').href=u;$('ok').hidden=false;location.href=u});
+$('cop').addEventListener('click',()=>{navigator.clipboard.writeText(msg).then(()=>{$('cop').textContent='Message copié'},()=>{$('cop').textContent='Copie impossible, utilise le lien'})});
 addEventListener('hashchange',vue);
 document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>setTimeout(vue)));
 maj();vue();
