@@ -61,7 +61,7 @@ const tiers = [
     ],
     cta: "Demander mon diagnostic",
     waText: "Bonjour Eve, je veux un diagnostic personnalisé pour mon projet agricole.",
-    paidWaText: "Bonjour Eve, je viens de payer le diagnostic personnalisé (12 000 FCFA) par MTN Mobile Money. Voici ma preuve de paiement :",
+    paidWaText: "Bonjour Eve, je viens de payer le diagnostic personnalisé (50 000 FCFA) par MTN Mobile Money. Voici ma preuve de paiement :",
   },
   {
     stage: "Rouge",
@@ -77,7 +77,7 @@ const tiers = [
     ],
     cta: "Réserver mon immersion",
     waText: "Bonjour Eve, je veux réserver une immersion sur le terrain à Odziba.",
-    paidWaText: "Bonjour Eve, je viens de payer l'immersion terrain (35 000 FCFA) par MTN Mobile Money. Voici ma preuve de paiement :",
+    paidWaText: "Bonjour Eve, je viens de payer l'immersion terrain (80 000 FCFA) par MTN Mobile Money. Voici ma preuve de paiement :",
   },
 ];
 
